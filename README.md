@@ -45,7 +45,6 @@ The dataset contains information like :
 
 # 📁 Project Structure :
 ```text
-dataset/
 Terrorism_Hotspots_Analysis.ipynb
 maps/
 README.md
