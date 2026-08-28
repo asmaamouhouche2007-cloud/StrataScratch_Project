@@ -45,6 +45,7 @@ The dataset contains information like :
 
 # 📁 Project Structure :
 ```text
+dataset
 Terrorism_Hotspots_Analysis.ipynb
 maps/
 README.md
@@ -62,6 +63,6 @@ git clone https://github.com/ParsaDEV15/TerrorismHotspot.git
 ```bash
 pip install -r requirements.txt
 ```
-
-3. Open the notebook and run the analysis.
+3. download the dataset from the link mentioned above and place it in the dataset folder .
+4. Open the notebook and run the analysis.
 
